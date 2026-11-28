@@ -7,7 +7,7 @@ Menu languages: English · ไทย · 中文 · 日本語 · 한국어
 
 ## ⬇️ Download
 
-**[Latest release](https://github.com/NTGBlack/re-hd-remaster-cheat-menu/releases/latest)**: `RE_HD_Remaster_Cheat_Menu_<version>.zip`. Check the SHA-256 in the release notes.
+**[Latest release](https://github.com/NTGBlack/re-hd-remaster-cheat-menu/releases/latest)** or **[Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/276)**: `RE_HD_Remaster_Cheat_Menu_<version>.zip`. Check the SHA-256 in the release notes.
 
 ![In-game menu](assets/rehd-mod-menu.jpg)
 
@@ -54,6 +54,6 @@ Uninstall: delete `dinput8.dll` and the `NTGBlack` folder from the game folder.
 
 ## Links
 
-🌐 [Website](https://ntgblack.web.app/resident-evil-hd-remaster-cheats) · 💬 [Discord](https://discord.gg/U4ZAwR6mfP) · 🧡 [Ko-fi](https://ko-fi.com/ntgblack)
+🟠 [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/276) · 🌐 [Website](https://ntgblack.web.app/resident-evil-hd-remaster-cheats) · 💬 [Discord](https://discord.gg/U4ZAwR6mfP) · 🧡 [Ko-fi](https://ko-fi.com/ntgblack)
 
 Not affiliated with CAPCOM. Uses Dear ImGui (MIT) and MinHook (BSD-2-Clause). Mod source is not published.
