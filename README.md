@@ -36,9 +36,10 @@ Uninstall: delete `dinput8.dll` and the `NTGBlack` folder from the game folder.
 | F11 / Shift+F11 | Freeze play time / Saves are not counted |
 | Insert | Open the item box anywhere |
 | Delete · Ctrl+X | Game speed x1 – x4 · hold Ctrl+X for x4 |
-| Menu | Add item (any item, first empty bag slot) · voice feedback · hotkeys on/off |
+| Menu | Add item (any item, first empty bag slot) · remove item · voice feedback · hotkeys on/off |
 
 - Cheats are not remembered: every game start begins with all of them off / x1. Game speed is always x1 while loading, at doors and during events.
+- Remove an item: **Add item** tab → **Remove** next to it → **Sure?** (the equipped weapon can't be removed).
 - Items you add, play time and the save count are saved with your game. Key items can break the story.
 - Extra inventory slots are not possible: the bag size is built into the game.
 - **Beta:** "No Crimson Heads" and the damage multiplier have not been fully tested yet.
