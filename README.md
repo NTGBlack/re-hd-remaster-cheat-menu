@@ -15,7 +15,7 @@ Menu languages: English · ไทย · 中文 · 日本語 · 한국어
 
 1. Back up your save (`Steam\userdata\<id>\304240\remote`).
 2. Steam → right-click the game → **Manage → Browse local files**.
-3. Extract `dinput8.dll` from the archive into that folder (next to `bhd.exe`). Updating: extract again and overwrite.
+3. Extract `dinput8.dll` from the archive into that folder — the same folder as `bhd.exe` (the game's .exe). Updating: extract again and overwrite.
 4. Start the game and press **Alt+O**.
 
 Uninstall: delete `dinput8.dll` and the `NTGBlack` folder from the game folder.
@@ -72,7 +72,7 @@ Xbox, PlayStation and any pad Steam supports.
 
 ### ภาษาไทย
 เมนูสูตรโกงในเกมสำหรับ Resident Evil HD Remaster (Steam) เป็นไฟล์ `dinput8.dll` ไฟล์เดียว ไม่ต้องเปิดโปรแกรมแยก · mod ฟรี ห้ามขาย
-**ติดตั้ง:** สำรองเซฟก่อน → Steam → คลิกขวาที่เกม → Manage → Browse local files → แตก `dinput8.dll` ลงโฟลเดอร์เกม (ข้าง `bhd.exe`) → เปิดเกมแล้วกด **Alt+O**
+**ติดตั้ง:** สำรองเซฟก่อน → Steam → คลิกขวาที่เกม → Manage → Browse local files → แตก `dinput8.dll` ไว้ในโฟลเดอร์เดียวกับ `bhd.exe` (ไฟล์ .exe ของเกม) → เปิดเกมแล้วกด **Alt+O**
 **จอย:** กด **R1 + กากบาท** (Xbox: **RB + A**) ค้างไว้ประมาณ 0.5 วินาที เปิด / ปิดเมนู · อนาล็อกซ้ายเลื่อนเคอร์เซอร์ · วงกลม / B คลิก · กากบาท / A ย้อนกลับ · อนาล็อกขวาเลื่อนหน้า · ปุ่มทิศทางเลื่อนระหว่างแถว
 **จำค่าสูตร:** สูตรที่เปิดไว้จะถูกจำ (`NTGBlack\REHD.ini`) เปิดเกมใหม่ก็ยังอยู่ · ปุ่มสีแดง **Turn all cheats off** ด้านบนเมนู ปิดทุกอย่างกลับเป็น ปิด / x1
 **ถอนการติดตั้ง:** ลบ `dinput8.dll` และโฟลเดอร์ `NTGBlack`
