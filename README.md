@@ -59,8 +59,14 @@ Xbox, PlayStation and any pad Steam supports.
 - Items you add, play time and the save count are saved with your game. Key items can break the story.
 - Extra inventory slots are not possible: the bag size is built into the game.
 - **Beta:** "No Crimson Heads" and the damage multiplier have not been fully tested yet.
-- Want to skip the door animations? Use our separate mod **[RE HD Remaster Door Skip](https://github.com/NTGBlack/re-hd-remaster-door-skip)** — it works together with this menu.
 - Bug reports: attach `NTGBlack\REHD_log.txt` from the game folder → [Discord](https://discord.gg/U4ZAwR6mfP) or the Issues tab.
+
+## ➕ Also try
+
+| Mod | What it does | Links |
+|---|---|---|
+| **RE HD Remaster Door Skip** | Skips the door scenes (~2 s instead of 7.5 s), works together with this menu | [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/282) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-door-skip) · [Website](https://ntgblack.web.app/resident-evil-hd-door-skip) |
+| **RE HD Remaster แปลไทย** | Thai translation of the whole game, works together with this menu | [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/277) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-thai) · [Website](https://ntgblack.web.app/resident-evil-hd-remaster-thai) |
 
 ---
 
@@ -70,7 +76,8 @@ Xbox, PlayStation and any pad Steam supports.
 **จอย:** กด **R1 + กากบาท** (Xbox: **RB + A**) ค้างไว้ประมาณ 0.5 วินาที เปิด / ปิดเมนู · อนาล็อกซ้ายเลื่อนเคอร์เซอร์ · วงกลม / B คลิก · กากบาท / A ย้อนกลับ · อนาล็อกขวาเลื่อนหน้า · ปุ่มทิศทางเลื่อนระหว่างแถว
 **จำค่าสูตร:** สูตรที่เปิดไว้จะถูกจำ (`NTGBlack\REHD.ini`) เปิดเกมใหม่ก็ยังอยู่ · ปุ่มสีแดง **Turn all cheats off** ด้านบนเมนู ปิดทุกอย่างกลับเป็น ปิด / x1
 **ถอนการติดตั้ง:** ลบ `dinput8.dll` และโฟลเดอร์ `NTGBlack`
-อยากข้ามฉากเปิดประตู ใช้ mod แยก [RE HD Remaster Door Skip](https://github.com/NTGBlack/re-hd-remaster-door-skip) ได้ (ใช้ร่วมกันได้) · เวอร์ชันนี้เป็น beta: "ไม่มี Crimson Head" และตัวคูณดาเมจยังทดสอบไม่ครบ
+**ลองด้วย:** RE HD Remaster Door Skip — ข้ามฉากเปิดประตู (~2 วินาที แทน 7.5) ใช้ร่วมกับเมนูนี้ได้ · [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/282) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-door-skip) · [เว็บไซต์](https://ntgblack.web.app/resident-evil-hd-door-skip?lang=th)
+เวอร์ชันนี้เป็น beta: "ไม่มี Crimson Head" และตัวคูณดาเมจยังทดสอบไม่ครบ
 
 ## Links
 
