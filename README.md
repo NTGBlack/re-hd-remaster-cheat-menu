@@ -58,6 +58,7 @@ Xbox, PlayStation and any pad Steam supports.
 - Remove an item: **Add item** tab → **Remove** next to it → **Sure?** (the equipped weapon can't be removed).
 - Items you add, play time and the save count are saved with your game. Key items can break the story.
 - Extra inventory slots are not possible: the bag size is built into the game.
+- **Works with .asi mods** (0.9.3): put the `.asi` file in the game folder, in `scripts\` or in `plugins\` and this menu loads it. You do **not** need Ultimate ASI Loader (its `dinput8.dll` would replace this menu). Turn it off with `LoadAsiMods=0` under `[Prefs]` in `NTGBlack\REHD.ini`.
 - **Beta:** "No Crimson Heads" and the damage multiplier have not been fully tested yet.
 - Bug reports: attach `NTGBlack\REHD_log.txt` from the game folder → [Discord](https://discord.gg/U4ZAwR6mfP) or the Issues tab.
 
@@ -75,6 +76,7 @@ Xbox, PlayStation and any pad Steam supports.
 **ติดตั้ง:** สำรองเซฟก่อน → Steam → คลิกขวาที่เกม → Manage → Browse local files → แตก `dinput8.dll` ไว้ในโฟลเดอร์เดียวกับ `bhd.exe` (ไฟล์ .exe ของเกม) → เปิดเกมแล้วกด **Alt+O**
 **จอย:** กด **R1 + กากบาท** (Xbox: **RB + A**) ค้างไว้ประมาณ 0.5 วินาที เปิด / ปิดเมนู · อนาล็อกซ้ายเลื่อนเคอร์เซอร์ · วงกลม / B คลิก · กากบาท / A ย้อนกลับ · อนาล็อกขวาเลื่อนหน้า · ปุ่มทิศทางเลื่อนระหว่างแถว
 **จำค่าสูตร:** สูตรที่เปิดไว้จะถูกจำ (`NTGBlack\REHD.ini`) เปิดเกมใหม่ก็ยังอยู่ · ปุ่มสีแดง **Turn all cheats off** ด้านบนเมนู ปิดทุกอย่างกลับเป็น ปิด / x1
+**ใช้กับ mod .asi ได้:** วางไฟล์ `.asi` ในโฟลเดอร์เกม, `scripts` หรือ `plugins` ได้เลย ไม่ต้องลง ASI Loader (0.9.3)
 **ถอนการติดตั้ง:** ลบ `dinput8.dll` และโฟลเดอร์ `NTGBlack`
 **ลองด้วย:** RE HD Remaster Door Skip — ข้ามฉากเปิดประตู (~2 วินาที แทน 7.5) ใช้ร่วมกับเมนูนี้ได้ · [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/282) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-door-skip) · [เว็บไซต์](https://ntgblack.web.app/resident-evil-hd-door-skip?lang=th)
 เวอร์ชันนี้เป็น beta: "ไม่มี Crimson Head" และตัวคูณดาเมจยังทดสอบไม่ครบ
