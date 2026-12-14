@@ -26,17 +26,18 @@ Uninstall: delete `dinput8.dll` and the `NTGBlack` folder from the game folder.
 |---|---|
 | Alt+O | Open / close the in-game menu (the game pauses) |
 | F1 | Full HP + cure poison |
-| F2 | God mode |
+| F2 | God mode (also blocks the dog's pin-down kill) |
 | F3 | Ammo never runs out (no reload) |
 | F4 | Ink Ribbons never run out |
 | F5 | Defense items never run out (Dagger, Flash Grenade / Stun Gun) |
 | F6 | One-hit kill |
 | F7 / F8 | Damage multiplier up / down |
 | F9 | No Crimson Heads |
+| F10 | One-shot head burst: every handgun / shotgun / magnum shot bursts a zombie's head |
 | F11 / Shift+F11 | Freeze play time / Saves are not counted |
 | Insert | Open the item box anywhere |
 | Delete · Ctrl+X | Game speed x1 – x4 · hold Ctrl+X for x4 |
-| Menu | Add item (any item, first empty bag slot) · remove item · voice feedback · hotkeys on/off · red **Turn all cheats off** button |
+| Menu | Add item (any item, first empty bag slot) · remove item (weapons the character can't hold are dimmed) · voice feedback · hotkeys on/off · red **Turn all cheats off** button |
 
 ## 🎮 Controller
 
@@ -77,6 +78,7 @@ Xbox, PlayStation and any pad Steam supports.
 **จอย:** กด **R1 + กากบาท** (Xbox: **RB + A**) ค้างไว้ประมาณ 0.5 วินาที เปิด / ปิดเมนู · อนาล็อกซ้ายเลื่อนเคอร์เซอร์ · วงกลม / B คลิก · กากบาท / A ย้อนกลับ · อนาล็อกขวาเลื่อนหน้า · ปุ่มทิศทางเลื่อนระหว่างแถว
 **จำค่าสูตร:** สูตรที่เปิดไว้จะถูกจำ (`NTGBlack\REHD.ini`) เปิดเกมใหม่ก็ยังอยู่ · ปุ่มสีแดง **Turn all cheats off** ด้านบนเมนู ปิดทุกอย่างกลับเป็น ปิด / x1
 **ใช้กับ mod .asi ได้:** วางไฟล์ `.asi` ในโฟลเดอร์เกม, `scripts` หรือ `plugins` ได้เลย ไม่ต้องลง ASI Loader (0.9.3)
+**ยิงหัวกระจุย (F10, 0.9.4):** ยิงซอมบี้ด้วยปืนพก / ลูกซอง / แม็กนั่ม นัดเดียวหัวกระจุย
 **ถอนการติดตั้ง:** ลบ `dinput8.dll` และโฟลเดอร์ `NTGBlack`
 **ลองด้วย:** RE HD Remaster Door Skip — ข้ามฉากเปิดประตู (~2 วินาที แทน 7.5) ใช้ร่วมกับเมนูนี้ได้ · [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/282) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-door-skip) · [เว็บไซต์](https://ntgblack.web.app/resident-evil-hd-door-skip?lang=th)
 เวอร์ชันนี้เป็น beta: "ไม่มี Crimson Head" และตัวคูณดาเมจยังทดสอบไม่ครบ
