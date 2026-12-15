@@ -26,7 +26,7 @@ Uninstall: delete `dinput8.dll` and the `NTGBlack` folder from the game folder.
 |---|---|
 | Alt+O | Open / close the in-game menu (the game pauses) |
 | F1 | Full HP + cure poison |
-| F2 | God mode (also blocks the dog's pin-down kill) |
+| F2 | God mode (also blocks instant kills: dog, Hunter, Chimera, Tyrant, Lisa, big shark — beta) |
 | F3 | Ammo never runs out (no reload) |
 | F4 | Ink Ribbons never run out |
 | F5 | Defense items never run out (Dagger, Flash Grenade / Stun Gun) |
