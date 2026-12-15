@@ -26,7 +26,7 @@ Uninstall: delete `dinput8.dll` and the `NTGBlack` folder from the game folder.
 |---|---|
 | Alt+O | Open / close the in-game menu (the game pauses) |
 | F1 | Full HP + cure poison |
-| F2 | God mode (also blocks instant kills: dog, Hunter, Chimera, Tyrant, Lisa, big shark — beta) |
+| F2 | God mode (also blocks instant kills: dog, Hunter, Chimera, Tyrant grab + impale, Lisa, big shark — beta) |
 | F3 | Ammo never runs out (no reload) |
 | F4 | Ink Ribbons never run out |
 | F5 | Defense items never run out (Dagger, Flash Grenade / Stun Gun) |
@@ -87,4 +87,6 @@ Xbox, PlayStation and any pad Steam supports.
 
 🟠 [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/276) · 🌐 [Website](https://ntgblack.web.app/resident-evil-hd-remaster-cheats) · 💬 [Discord](https://discord.gg/U4ZAwR6mfP) · 🧡 [Ko-fi](https://ko-fi.com/ntgblack)
 
-Not affiliated with CAPCOM. Uses Dear ImGui (MIT) and MinHook (BSD-2-Clause). Mod source is not published.
+**License:** MIT, Copyright (c) 2026 NTGBlack (see [LICENSE](LICENSE)). The release files are covered; the mod source is not published. The mod is free, please don't sell it.
+
+Not affiliated with CAPCOM. Uses Dear ImGui (MIT) and MinHook (BSD-2-Clause); their notices are in `THIRD_PARTY_LICENSES.txt` in the zip.
